@@ -13,11 +13,11 @@ export type UiButtonClickDetail = {
 };
 
 /**
- * `ui-button` — przycisk UI z typowanymi wariantami i eventem domenowym.
+ * `ui-button` — UI button with typed variants and a domain-level event.
  *
  * - Input: `variant`, `size`, `disabled`, `loading`, `type`, `label`
  * - Output: `ui-click` (bubbles + composed)
- * - A11y: `aria-busy` w trybie `loading`
+ * - A11y: `aria-busy` when `loading` is true
  */
 @customElement("ui-button")
 export class UiButton extends LitElement {
@@ -35,8 +35,8 @@ export class UiButton extends LitElement {
   @property({ type: String }) type: UiButtonNativeType = 'button';
 
   /**
-   * Opcjonalny label jako fallback, gdy slot jest pusty.
-   * Preferuj slot: `<ui-button>Tekst</ui-button>`.
+   * Optional label used as fallback when the default slot is empty.
+   * Prefer the default slot: `<ui-button>Text</ui-button>`.
    */
   @property({ type: String }) label?: string;
 
