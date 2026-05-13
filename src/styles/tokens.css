@@ -1,0 +1,61 @@
+:root {
+  /* Typography */
+  --ds-font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --ds-font-size-sm: 0.9rem;
+  --ds-font-size-md: 1rem;
+  --ds-font-size-lg: 1.05rem;
+  --ds-line-height: 1.2;
+
+  /* Motion */
+  --ds-duration-fast: 120ms;
+  --ds-ease-standard: ease;
+
+  /* Radii */
+  --ds-radius-sm: 9px;
+  --ds-radius-md: 10px;
+  --ds-radius-lg: 12px;
+
+  /* Space */
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 0.75rem;
+
+  /* Colors */
+  --ds-color-fg: #0f172a;
+  --ds-color-bg: #ffffff;
+  --ds-color-surface: #ffffff;
+  --ds-color-border: #e2e8f0;
+  --ds-color-border-hover: #cbd5e1;
+
+  --ds-color-accent: #2563eb;
+  --ds-color-accent-hover: #1d4ed8;
+  --ds-color-on-accent: #ffffff;
+
+  --ds-color-ghost-hover: #f1f5f9;
+  --ds-color-secondary-hover: #f8fafc;
+
+  /* Focus */
+  --ds-focus-ring: color-mix(in srgb, var(--ds-color-accent) 35%, transparent);
+
+  /* Button defaults (component-level tokens, overridable) */
+  --ds-button-height: auto;
+  --ds-button-border-width: 1px;
+  --ds-button-disabled-opacity: 0.55;
+}
+
+/* Example dark theme override */
+:root[data-theme="dark"] {
+  --ds-color-fg: #e2e8f0;
+  --ds-color-bg: #0b1220;
+  --ds-color-surface: #0f172a;
+  --ds-color-border: #243044;
+  --ds-color-border-hover: #334155;
+
+  --ds-color-secondary-hover: color-mix(
+    in srgb,
+    var(--ds-color-surface) 70%,
+    white
+  );
+  --ds-color-ghost-hover: color-mix(in srgb, var(--ds-color-surface) 70%, white);
+}
+
